@@ -2,7 +2,7 @@
 
 An interactive flying lesson for beginners in Microsoft Flight Simulator 2024. Pick an aircraft, move the controls in live diagrams, then fly five short missions in a small simulator in your browser.
 
-**Open the site:** https://YOUR-USERNAME.github.io/first-flights/
+**Open the site:** [https://YOUR-USERNAME.github.io/first-flights/](https://luka-horjak.github.io/first-flights/)
 
 *Slovenski opis je [spodaj](#slovensko).*
 
